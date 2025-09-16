@@ -1,0 +1,41 @@
+{
+  "utilisateurs": [
+    {
+      "nomUtilisateur": "landry",
+      "mailUtilisateur": "landrytagne34@gmail.com",
+      "motDePasse": "123456",
+      "motDePasseConfirmation": "123456",
+      "id": "1"
+    },
+    {
+      "nomUtilisateur": "tactile",
+      "mailUtilisateur": "lanlan@gmail.com",
+      "motDePasse": "123456",
+      "motDePasseConfirmation": "123456",
+      "id": "7"
+    },
+    {
+      "id": "eb14",
+      "nomUtilisateur": "clive ",
+      "mailUtilisateur": "clive@gmail.com",
+      "motDePasse": "987654"
+    },
+    {
+      "id": "4d17",
+      "nomUtilisateur": "Merveille",
+      "mailUtilisateur": "merveille@gmail.com",
+      "motDePasse": "02004tld"
+    }
+  ],
+  "publications": [
+    {
+      "id": "9224",
+      "textePublication": "Bonoujour tout le monde",
+      "imagePublication": "https://images.mlssoccer.com/image/private/t_editorial_landscape_12_desktop/f_png/mls/ce0tax7nmhwg065vny3g.png",
+      "idUtilisateur": "4d17",
+      "datePublication": "2025-07-22T11:00:57.324Z",
+      "likePublication": 0,
+      "auteur": "Merveille"
+    }
+  ]
+}
